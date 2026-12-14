@@ -1,0 +1,23 @@
+{
+  "project": "cdk2-qsar-sumayya-akram",
+  "author": "Sumayya Akram",
+  "dataset": "my_own",
+  "data_source": "https://www.ebi.ac.uk/chembl/explore/target/CHEMBL301",
+  "endpoint": "pIC50",
+  "n_compounds": 2035,
+  "n_scaffolds": 898,
+  "lipinski_pass_percent": 78.7,
+  "mean_molecular_weight": 420.5,
+  "features": "Morgan fingerprint, radius 2, 2048 bits",
+  "model": "RandomForestRegressor(n_estimators=150, min_samples_leaf=2)",
+  "random_split_r2": 0.584,
+  "random_split_rmse": 0.73,
+  "random_split_mae": 0.553,
+  "scaffold_split_r2": 0.372,
+  "scaffold_split_rmse": 0.971,
+  "y_scramble_r2": -0.21,
+  "mean_nearest_neighbour_similarity": 0.577,
+  "seed": 42,
+  "rdkit_version": "2026.09.3",
+  "sklearn_version": "1.6.1"
+}
